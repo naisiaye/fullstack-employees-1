@@ -1,5 +1,5 @@
 {
-  "name": "fullstack-employees",
+  "name": "fullstack-employees-1",
   "main": "server.js",
   "type": "module",
   "scripts": {
@@ -16,8 +16,8 @@
     "#*": "./*.js"
   },
   "dependencies": {
-    "express": "^5.1.0",
-    "pg": "^8.14.1"
+    "express": "^5.2.1",
+    "pg": "^8.17.2"
   },
   "devDependencies": {
     "supertest": "^7.1.0",
@@ -25,5 +25,21 @@
   },
   "engines": {
     "node": ">=22"
-  }
+  },
+  "version": "1.0.0",
+  "description": "You've done a great job building an employee-management API with placeholder data. Now you can be trusted to build the API with a real database!",
+  "directories": {
+    "doc": "docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/naisiaye/fullstack-employees-1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/naisiaye/fullstack-employees-1/issues"
+  },
+  "homepage": "https://github.com/naisiaye/fullstack-employees-1#readme"
 }
